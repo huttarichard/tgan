@@ -1,0 +1,17 @@
+[project]
+name = "tgat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "torch>=2.9.1",
+    "tqdm>=4.67.1",
+    "kgclient",
+]
+
+[tool.uv.sources]
+kgclient = { path = "/Users/richard/Projects/agentic/kg/services/kg/client/python", editable = true }
