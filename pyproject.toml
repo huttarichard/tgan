@@ -11,6 +11,8 @@ dependencies = [
     "torch>=2.9.1",
     "tqdm>=4.67.1",
     "kgclient",
+    "yfinance>=0.2.66",
+    "matplotlib>=3.10.7",
 ]
 
 [tool.uv.sources]

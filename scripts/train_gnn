@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Train GNN on KG dataset
+python learn_edge.py -d kg --n_layer 1 --n_degree 10 --bs 400

@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [ "$#" -ne 3 ]; then
+  echo "Usage: $0 <server_ip> <port> <path>"
+  exit 1
+fi
+
+SERVER="$1"
+PORT="$2"
+REMOTE_PATH="$3"
+
+rsync -av --exclude='.git' --exclude='.venv' --exclude='venv' --exclude='pyproject.toml' --exclude-from='.gitignore' -e "ssh -p $PORT" ./ "$SERVER:$REMOTE_PATH"
+

@@ -1,0 +1,3 @@
+#!/bin/bash
+
+python spy/analyze.py --file_path ./spy/result.csv

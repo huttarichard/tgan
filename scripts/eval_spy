@@ -1,0 +1,3 @@
+#!/bin/bash
+
+python spy/learn.py --data kg --model_path ./saved_checkpoints/-attn-prod-kg.pth --agg_method attn --attn_mode prod --ticker SPY --embedding_window 30d --n_layer 1
